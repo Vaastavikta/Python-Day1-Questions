@@ -1,0 +1,4 @@
+#4. Create a tuple with mutable elements and modify the mutable data inside it.
+t = ([1,2,3], [4,5])
+t[0][0] = 100
+print(t)
